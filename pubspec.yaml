@@ -1,0 +1,47 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+    
+  # UI utilities
+  cupertino_icons: ^1.0.6
+  flutter_slidable: ^3.0.1
+  
+  # Sensor packages - CORE for PDR
+  sensors_plus: ^4.0.2           # Accelerometer, Gyroscope, Magnetometer
+  flutter_compass: ^0.8.0        # Compass for heading (backup)
+  
+  # QR Code scanning for visual checkpoints
+  mobile_scanner: ^4.0.1
+  
+  # Text-to-Speech for accessibility....add this later causes some bugs
+
+  
+  # Firebase for backend
+  firebase_core: ^2.27.0
+  cloud_firestore: ^4.15.0
+  firebase_auth: ^4.17.0
+  
+  # State management
+  provider: ^6.1.1
+  
+  # Permissions
+  permission_handler: ^11.3.0
+  
+  # Math utilities
+  vector_math: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

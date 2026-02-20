@@ -1,0 +1,36 @@
+
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Avoid print statements in production code
+    avoid_print: false
+    
+    # Prefer const constructors
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    
+    # Code style
+    prefer_single_quotes: true
+    sort_constructors_first: true
+    
+    # Avoid unnecessary code
+    unnecessary_brace_in_string_interps: true
+    unnecessary_const: true
+    unnecessary_new: true
+    
+    # Documentation
+    public_member_api_docs: false
+    
+    # Type safety
+    always_declare_return_types: true
+    avoid_dynamic_calls: false
+
+analyzer:
+  errors:
+    missing_required_param: error
+    missing_return: error
+    
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
